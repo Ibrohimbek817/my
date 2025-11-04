@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back img{
+    position: absolute;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    user-select: none;
+    width: 100%;
+    
+}
+
+.kirish{
+    width: 450px;
+    height: 450px;
+    box-shadow: 0px 0px 3px rgb(216, 70, 253);
+    transform: translateY(120px);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input{
+    width: 500px;
+    height: 50px;
+}
+
+input.email{
+    border-radius: 10px;
+    display: inline-block;
+    transform: translateY(-175px) translate(235px);
+    background-color: #9e46fd;
+    border: none;
+    margin: -200px;
+    outline: none;
+    transition: 0.3s all;
+}
+
+input.email::placeholder{
+    color: black;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    transform: translate(160px);
+}
+
+input.email:focus{
+    box-shadow: 0px 0px 10px #9e46fd;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 15px;
+    font-style: normal;
+    background-color: #9e46fd;
+}
+
+input.parol{
+    border-radius: 10px;
+    display: inline-block;
+    transform: translateY(-90px) translate(257px);
+    background-color: #9e46fd;
+    border: none;
+    margin: -200px;
+    outline: none;
+}
+
+input.parol::placeholder{
+    color: black;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    transform: translate(160px);
+}
+
+input.parol:focus{
+    box-shadow: 0px 0px 10px #9e46fd;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 15px;
+    font-style: normal;
+    background-color: #9e46fd;
+}
+
+input.code{
+    border-radius: 10px;
+    display: inline-block;
+    transform: translateY(-5px) translate(280px);
+    background-color: #9e46fd;
+    border: none;
+    margin: -200px;
+    outline: none;
+    transition: 0.3s all;
+}
+
+input.code::placeholder{
+    color: black;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    transform: translate(110px);
+}
+
+input.code:focus{
+    box-shadow: 0px 0px 10px #9e46fd;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 15px;
+    font-style: normal;
+    background-color: #9e46fd;
+}
+
+button.kod{
+    width: 500px;
+    height: 50px;
+    border-radius: 10px;
+    display: inline-block;
+    position: relative;top: 80px;left: 203px;
+    background-color: aqua;
+    border: none;
+    margin: -100px;
+    outline: none;
+    transition: 0.3s all;
+    font-size: 20px;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+button.kod:hover{
+    transform: scale(1.02);
+    transition: 0.3s all;
+    box-shadow: 0px 0px 5px #ffd;
+}
+
+.media{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;top: 170px;left: -55px;
+    gap: 20px;
+}
+
+.google{
+    width: 70px;
+    height: 70px;
+    box-shadow: 0px 0px 3px gray;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s all;
+}
+
+.google:hover{
+    transform: scale(1.1);
+    box-shadow: none;
+}
+
+.telegram{
+    width: 70px;
+    height: 70px;
+    box-shadow: 0px 0px 3px gray;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s all;
+}
+
+.telegram:hover{
+    transform: scale(1.1);
+    box-shadow: none;
+}
+
+.github{
+    width: 70px;
+    height: 70px;
+    box-shadow: 0px 0px 3px gray;
+    border-radius: 10px;
+    transition: 0.3s all;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.github:hover{
+    transform: scale(1.1);
+    box-shadow: none;
+}
+
+.discord{
+    width: 70px;
+    height: 70px;
+    box-shadow: 0px 0px 3px gray;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s all;
+}
+
+.discord:hover{
+    transform: scale(1.1);
+    box-shadow: none;
+}
+
+img.googleimg{
+    width: 40px;
+}
+
+img.telegramimg{
+    width: 40px;
+}
+
+img.githubimg{
+    width: 50px;
+}
+
+img.discordimg{
+    width: 40px;
+}
+
